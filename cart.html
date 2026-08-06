@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>سلة المشتريات - Kova Coffee</title>
+    <link rel="stylesheet" href="style.css"> <!-- اربطه بملف التصميم الخاص بك -->
+    <script src="cart.js" defer></script> <!-- اربطه بملف الجافاسكريبت الخاص بك -->
+</head>
+<body style="font-family: Arial, sans-serif; background-color: #f9f9f9; margin: 0;">
+
+    <!-- شريط التنقل العلوي -->
+    <nav class="navbar" style="display: flex; justify-content: space-between; align-items: center; background: #2c1d11; padding: 15px 30px; color: white;">
+        <div class="logo" style="font-size: 20px; font-weight: bold; color: #e6c594;">Kova Coffee</div>
+        <ul class="nav-links" style="list-style: none; display: flex; gap: 20px; margin: 0; padding: 0;">
+            <li><a href="index.html" style="color: white; text-decoration: none;">الرئيسية</a></li>
+            <li><a href="cart.html" style="color: #e6c594; text-decoration: none;">🛒 سلة المشتريات (<span id="cart-count">0</span>)</a></li>
+        </ul>
+    </nav>
+
+    <!-- محتوى صفحة السلة -->
+    <section class="cart-section" style="padding: 40px; text-align: center;">
+        <h2>سلة المشتريات الخاصة بك</h2>
+        
+        <!-- المكان الذي ستظهر فيه المنتجات المضافة ديناميكياً -->
+        <div id="cart-items-container" style="margin-top: 25px; display: flex; flex-direction: column; gap: 15px; align-items: center;">
+            <!-- المنتجات ستظهر هنا تلقائياً -->
+        </div>
+
+        <!-- زر إتمام الطلب عبر واتساب -->
+        <div style="margin-top: 35px;">
+            <button id="checkout-whatsapp" style="background-color: #25d366; color: white; padding: 12px 25px; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 16px;">إتمام الطلب عبر واتساب 📱</button>
+        </div>
+    </section>
+
+    <section>
+        
+    </section>
+
+    <section class="footer" style="background: #2c1d11; color: white; text-align: center; padding: 20px 0; margin-top: 40px;">
+        <p>&copy; 2024 Kova Coffee. جميع الحقوق محفوظة.</p>
+</body>
+</html>

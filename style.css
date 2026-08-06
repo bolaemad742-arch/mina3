@@ -1,0 +1,206 @@
+body {
+    direction: rtl;
+    background-color: #fcfbfa;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+.logo {
+    font-size:22px;
+    font-weight: bold;
+    color: #4a3525;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.nav-links li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+.nav-links li a:hover {
+    color: #c5a059;
+}
+.whatsapp-btn {
+    background-color: #25d366;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+.hero-section {
+    position: relative;
+    width: 100%;
+    max-height: 1200px;
+    margin-top: 20px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.hero-section img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+.hero-content {
+    position: absolute;
+    top: 50%;
+    right: -45%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+    width: 85%;
+    z-index: 2;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5);
+}
+.hero-btn {
+    display: inline-block;
+    background-color: #c5a059;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+.hero-btn:hover {
+    background-color: #a67c3f;
+}
+/* تنسيق قسم المنتجات العام */
+.products-section {
+    padding: 40px 20px;
+    background-color: #fcfbfa;
+    direction: rtl;
+}
+
+.products-section .container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* عنوان القسم */
+.section-title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #333333;
+    margin-bottom: 30px;
+}
+
+/* شبكة الكاردز (توزيعها جنب بعض) */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+/* تصميم الكارد الواحد */
+.card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* صورة الكارد */
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* عنوان المنتج جوه الكارد */
+.card h3 {
+    font-size: 20px;
+    color: #333333;
+    margin-bottom: 10px;
+}
+
+/* وصف المنتج */
+.card p {
+    font-size: 14px;
+    color: #666666;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+/* السعر */
+.price {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    color: #c5a059;
+    margin-bottom: 15px;
+}
+
+/* زر أضف للسلة */
+.cart-btn {
+    display: inline-block;
+    background-color: #333333;
+    color: #ffffff;
+    padding: 8px 25px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.cart-btn:hover {
+    background-color: #c5a059;
+}
+@media (max-width: 768px) {
+    
+    /* 1. الناف بار يرتب نفسه تحت بعضه بدل ما يتشاعس */
+    .navbar {
+        flex-direction: column;
+        padding: 15px;
+        text-align: center;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 15px;
+    }
+
+    /* 2. تصغير الخط العريض في الواجهة عشان يكفي شاشة الموبايل */
+    .hero-content h1 {
+        font-size: 20px;
+    }
+
+    .hero-section img {
+        height: 250px; /* تصغير ارتفاع الصورة شوية للموبايل */
+    }
+
+    /* 3. الكاردز بتاعة المنتجات تاخد عرض الشاشة وتترتب بانتظام */
+    .cards-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%; /* يملى عرض الشاشة بشكل شيك */
+    }
+}
